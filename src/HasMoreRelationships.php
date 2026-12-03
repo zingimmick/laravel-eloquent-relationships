@@ -25,14 +25,13 @@ trait HasMoreRelationships
      *
      * @template TRelatedModel of \Illuminate\Database\Eloquent\Model
      *
+     * @param class-string<TRelatedModel> $related
      * @param string|null $table
      * @param string|null $foreignPivotKey
      * @param string|null $relatedPivotKey
      * @param string|null $parentKey
      * @param string|null $relatedKey
      * @param string|null $relation
-     *
-     * @phpstan-param class-string<TRelatedModel> $related
      */
     public function belongsToOne(
         mixed $related,
@@ -77,13 +76,12 @@ trait HasMoreRelationships
     /**
      * Instantiate a new BelongsToOne relationship.
      *
+     * @param string $table
+     * @param string $foreignPivotKey
+     * @param string $relatedPivotKey
+     * @param string $parentKey
+     * @param string $relatedKey
      * @param string|null $relationName
-     *
-     * @phpstan-param string $table
-     * @phpstan-param string $foreignPivotKey
-     * @phpstan-param string $relatedPivotKey
-     * @phpstan-param string $parentKey
-     * @phpstan-param string $relatedKey
      */
     protected function newBelongsToOne(
         Builder $query,
@@ -112,15 +110,14 @@ trait HasMoreRelationships
      *
      * @template TRelatedModel of \Illuminate\Database\Eloquent\Model
      *
+     * @param class-string<TRelatedModel> $related
+     * @param string $name
      * @param string|null $table
      * @param string|null $foreignPivotKey
      * @param string|null $relatedPivotKey
      * @param string|null $parentKey
      * @param string|null $relatedKey
-     *
-     * @phpstan-param class-string<TRelatedModel> $related
-     * @phpstan-param string $name
-     * @phpstan-param bool $inverse
+     * @param bool $inverse
      */
     public function morphToOne(
         mixed $related,
@@ -171,15 +168,14 @@ trait HasMoreRelationships
     /**
      * Instantiate a new MorphToOne relationship.
      *
+     * @param string $name
+     * @param string $table
+     * @param string $foreignPivotKey
+     * @param string $relatedPivotKey
+     * @param string $parentKey
+     * @param string $relatedKey
      * @param string|null $relationName
-     *
-     * @phpstan-param string $name
-     * @phpstan-param string $table
-     * @phpstan-param string $foreignPivotKey
-     * @phpstan-param string $relatedPivotKey
-     * @phpstan-param string $parentKey
-     * @phpstan-param string $relatedKey
-     * @phpstan-param bool $inverse
+     * @param bool $inverse
      */
     protected function newMorphToOne(
         Builder $query,
@@ -212,14 +208,13 @@ trait HasMoreRelationships
      *
      * @template TRelatedModel of \Illuminate\Database\Eloquent\Model
      *
+     * @param class-string<TRelatedModel> $related
+     * @param string $name
      * @param string|null $table
      * @param string|null $foreignPivotKey
      * @param string|null $relatedPivotKey
      * @param string|null $parentKey
      * @param string|null $relatedKey
-     *
-     * @phpstan-param class-string<TRelatedModel> $related
-     * @phpstan-param string $name
      */
     public function morphedByOne(
         mixed $related,

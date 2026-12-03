@@ -72,7 +72,7 @@ class MorphToOne extends MorphToMany implements SupportsPartialRelations
     /**
      * Get the results of the relationship.
      *
-     * @phpstan-return \Illuminate\Database\Eloquent\Model|mixed|null
+     * @return \Illuminate\Database\Eloquent\Model|mixed|null
      */
     public function getResults(): mixed
     {

@@ -1,8 +1,8 @@
 # Laravel Eloquent Relationships
 
 <p align="center">
-<a href="https://github.com/zingimmick/laravel-eloquent-relationships/actions"><img src="https://github.com/zingimmick/laravel-eloquent-relationships/actions/workflows/tests.yml/badge.svg?branch=2.x" alt="Build Status"></a>
-<a href="https://codecov.io/gh/zingimmick/laravel-eloquent-relationships"><img src="https://codecov.io/gh/zingimmick/laravel-eloquent-relationships/branch/2.x/graph/badge.svg" alt="Code Coverage" /></a>
+<a href="https://github.com/zingimmick/laravel-eloquent-relationships/actions"><img src="https://github.com/zingimmick/laravel-eloquent-relationships/actions/workflows/tests.yml/badge.svg?branch=3.x" alt="Build Status"></a>
+<a href="https://codecov.io/gh/zingimmick/laravel-eloquent-relationships"><img src="https://codecov.io/gh/zingimmick/laravel-eloquent-relationships/branch/3.x/graph/badge.svg" alt="Code Coverage" /></a>
 <a href="https://packagist.org/packages/zing/laravel-eloquent-relationships"><img src="https://poser.pugx.org/zing/laravel-eloquent-relationships/v/stable.svg" alt="Latest Stable Version"></a>
 <a href="https://packagist.org/packages/zing/laravel-eloquent-relationships"><img src="https://poser.pugx.org/zing/laravel-eloquent-relationships/downloads" alt="Total Downloads"></a>
 <a href="https://packagist.org/packages/zing/laravel-eloquent-relationships"><img src="https://poser.pugx.org/zing/laravel-eloquent-relationships/v/unstable.svg" alt="Latest Unstable Version"></a>
@@ -11,9 +11,9 @@
 
 ## Requirements
 
-- [PHP 8.0+](https://php.net/releases/)
+- [PHP 8.2+](https://php.net/releases/)
 - [Composer](https://getcomposer.org)
-- [Laravel 8.69+](https://laravel.com/docs/releases)
+- [Laravel 12.0+](https://laravel.com/docs/releases)
 
 Require Laravel Eloquent Relationships using [Composer](https://getcomposer.org):
 
